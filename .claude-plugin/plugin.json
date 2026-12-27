@@ -1,0 +1,13 @@
+{
+  "name": "datastackresearch",
+  "displayName": "Data Stack Research",
+  "version": "1.1.0",
+  "description": "Sourced records on data software from Data Stack Research: shortlist and compare products, estimate costs and prepare sales calls. Includes templates for data contracts.",
+  "author": {
+    "name": "The Research HQ",
+    "email": "editors@theresearchhq.com"
+  },
+  "homepage": "https://datastackresearch.com/tools/mcp-server/",
+  "license": "MIT",
+  "privacyPolicyUrl": "https://datastackresearch.com/privacy/"
+}

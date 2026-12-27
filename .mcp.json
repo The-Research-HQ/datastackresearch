@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "datastackresearch": {
+      "type": "http",
+      "url": "https://datastackresearch.com/mcp"
+    }
+  }
+}
